@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aryaramadhan1421-jpg.github.io/arya-studio/sitemap.xml
